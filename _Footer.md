@@ -1,1 +1,1 @@
-### Website CMS - A small CMS with many Plugins
+**Website CMS - A small CMS with many Plugins**
